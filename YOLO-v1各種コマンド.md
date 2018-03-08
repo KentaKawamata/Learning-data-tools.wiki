@@ -74,14 +74,13 @@ IoU(b,g)=area(b∩g)/area(b∪g)
 IoUを用いて, 状態sにおいて行動aを行って状態s′に遷移する時の報酬関数Rは, 以下のように定義されます.
 
 Ra(s,s′)=sign(IoU(b′,g)−IoU(b,g))
-ある状態のIoUから次の状態へのIoUの差ですね.
-またこの値は正負がbinaryで制御されます.
+ある状態のIoUから次の状態へのIoUの差.
+またこの値は正負がbinaryで制御される.
 
 <img src="https://latex.codecogs.com/gif.latex?Rω(s,{s}')&space;=&space;\left\{&space;\begin{array}{ll}&space;\eta&space;&&space;IoU(b,g)≤τ&space;\\&space;-\eta&space;&&space;otherwise&space;\end{array}&space;\right." />
 
-Rω(s,{s}')={η−η if IoU(b,g)≤τ  otherwise 
-しきい値τを超えていれば+η, 無ければ−ηの報酬という形です.
-論文中ではη=3.0,τ=0.6に設定されています. η,τは経験則によるものが大きく, τはデカすぎるとなかなか達成できないので0.6という感じみたいです.
+閾値τを超えていれば+η, 無ければ−ηの報酬.
+ η,τは経験則によるものが大きく, τは過大だとなかなか達成できない.
 
 ### Recall
 
