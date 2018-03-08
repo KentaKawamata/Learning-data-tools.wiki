@@ -77,14 +77,12 @@ Ra(s,s′)=sign(IoU(b′,g)−IoU(b,g))
 ある状態のIoUから次の状態へのIoUの差ですね.
 またこの値は正負がbinaryで制御されます.
 
-```math
 Rω(s,s′) = \left\{
 \begin{array}{ll}
 η & IoU(b,g)≤τ \\
 −η & otherwise
 \end{array}
 \right.
-```
 
 Rω(s,s′)={η−η if IoU(b,g)≤τ  otherwise 
 しきい値τを超えていれば+η, 無ければ−ηの報酬という形です.
