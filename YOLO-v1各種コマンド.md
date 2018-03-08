@@ -3,6 +3,11 @@
 ```
 ./darknet yolo recall cfg/tiny-yolo_2class.cfg results/tiny-yolo_2class_final.weights
 ```
+
+なおここでは,`voc.2007.test`を`data/`ディレクトリに用意する必要がある.
+
+`voc.2007.test`の内容は事前に`process.py`で作成した`test.text`をコピー.
+
 ### 結果
 ```shell-session:結果
 0: Convolutional Layer: 448 x 448 x 3 image, 16 filters -> 448 x 448 x 16 image
@@ -58,3 +63,5 @@ Learning Rate: 0.0005, Momentum: 0.9, Decay: 0.0005
    31    86    89	RPs/Img: 44.75	IOU: 79.08%	Recall:96.63%
    32    87    90	RPs/Img: 44.79	IOU: 79.26%	Recall:96.67%
 ```
+
+### RPs/Img
