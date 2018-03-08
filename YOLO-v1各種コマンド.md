@@ -77,7 +77,7 @@ Ra(s,s′)=sign(IoU(b′,g)−IoU(b,g))
 ある状態のIoUから次の状態へのIoUの差ですね.
 またこの値は正負がbinaryで制御されます.
 
-https://latex.codecogs.com/gif.latex?Rω(s,s′)&space;=&space;\left\{&space;\begin{array}{ll}&space;η&space;&&space;IoU(b,g)≤τ&space;\\&space;−η&space;&&space;otherwise&space;\end{array}&space;\right.
+<img src= https://latex.codecogs.com/gif.latex?Rω(s,s′)&space;=&space;\left\{&space;\begin{array}{ll}&space;η&space;&&space;IoU(b,g)≤τ&space;\\&space;−η&space;&&space;otherwise&space;\end{array}&space;\right./>
 
 Rω(s,s′)={η−η if IoU(b,g)≤τ  otherwise 
 しきい値τを超えていれば+η, 無ければ−ηの報酬という形です.
