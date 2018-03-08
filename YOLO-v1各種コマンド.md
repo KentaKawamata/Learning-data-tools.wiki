@@ -74,9 +74,11 @@ Learning Rate: 0.0005, Momentum: 0.9, Decay: 0.0005
 
 IoUを用いて, 状態sにおいて行動aを行って状態s′に遷移する時の報酬関数Rは, 以下のように定義されます.
 
-Ra(s,s′)=sign(IoU(b′,g)−IoU(b,g))
+<img src="https://latex.codecogs.com/gif.latex?R_{a}\left&space;(&space;s,{s}'&space;\right&space;)&space;=&space;sign(IoU({b}',g)-IoU(b,g))"/>
+
 ある状態のIoUから次の状態へのIoUの差.
 またこの値は正負がbinaryで制御される.
+sign() ... 符号関数
 
 <img src="https://latex.codecogs.com/gif.latex?Rω(s,{s}')&space;=&space;\left\{&space;\begin{array}{ll}&space;\eta&space;&&space;IoU(b,g)≤τ&space;\\&space;-\eta&space;&&space;otherwise&space;\end{array}&space;\right." />
 
