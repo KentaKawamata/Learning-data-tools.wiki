@@ -1,8 +1,9 @@
-### 重みの認識精度を確認する
+## 重みの認識精度を確認する
 
 ```
 ./darknet yolo recall cfg/tiny-yolo_2class.cfg results/tiny-yolo_2class_final.weights
 ```
+### 結果
 ```shell-session:結果
 0: Convolutional Layer: 448 x 448 x 3 image, 16 filters -> 448 x 448 x 16 image
 1: Maxpool Layer: 448 x 448 x 16 image, 2 size, 2 stride
