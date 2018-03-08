@@ -70,7 +70,8 @@ Learning Rate: 0.0005, Momentum: 0.9, Decay: 0.0005
 
 学習の成功を評価する評価関数には報酬関数にはIoU(Intersection-over-Union)を用いる. IoUは, boxであるb(box)に対して, 目的となる領域g(ground truth box)がどれだけ含まれているかを見る.
 
-IoU(b,g)=area(b∩g)/area(b∪g)
+<img src="https://latex.codecogs.com/gif.latex?R_{a}\left&space;(&space;b,g&space;\right&space;)&space;=&space;\frac{area(b&space;\cap&space;g)}{area(b&space;\cup&space;g)}" />
+
 IoUを用いて, 状態sにおいて行動aを行って状態s′に遷移する時の報酬関数Rは, 以下のように定義されます.
 
 Ra(s,s′)=sign(IoU(b′,g)−IoU(b,g))
