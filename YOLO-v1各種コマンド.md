@@ -79,7 +79,7 @@ Ra(s,s′)=sign(IoU(b′,g)−IoU(b,g))
 
 <img src="https://latex.codecogs.com/gif.latex?Rω(s,s′)&space;=&space;\left\{&space;\begin{array}{ll}&space;\eta&space;&&space;IoU(b,g)≤τ&space;\\&space;-\eta&space;&&space;otherwise&space;\end{array}&space;\right." />
 
-Rω(s,s′)={η−η if IoU(b,g)≤τ  otherwise 
+Rω(s,{s}')={η−η if IoU(b,g)≤τ  otherwise 
 しきい値τを超えていれば+η, 無ければ−ηの報酬という形です.
 論文中ではη=3.0,τ=0.6に設定されています. η,τは経験則によるものが大きく, τはデカすぎるとなかなか達成できないので0.6という感じみたいです.
 
