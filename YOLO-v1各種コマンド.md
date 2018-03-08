@@ -65,3 +65,18 @@ Learning Rate: 0.0005, Momentum: 0.9, Decay: 0.0005
 ```
 
 ### RPs/Img
+
+### IOU(Intersection Over Union)
+
+学習の成功を評価する評価関数には報酬関数にはIoU(Intersection-over-Union)を用いる. IoUは, boxであるb(box)に対して, 目的となる領域g(ground truth box)がどれだけ含まれているかを見る.
+
+IoU(b,g)=area(b∩g)/area(b∪g)
+IoUを用いて, 状態sにおいて行動aを行って状態s′に遷移する時の報酬関数Rは, 以下のように定義されます.
+
+Ra(s,s′)=sign(IoU(b′,g)−IoU(b,g))
+ある状態のIoUから次の状態へのIoUの差ですね.
+またこの値は正負がbinaryで制御されます.
+
+Rω(s,s′)={η−η if IoU(b,g)≤τ  otherwise 
+しきい値τを超えていれば+η, 無ければ−ηの報酬という形です.
+論文中ではη=3.0,τ=0.6に設定されています. η,τは経験則によるものが大きく, τはデカすぎるとなかなか達成できないので0.6という感じみたいです.
